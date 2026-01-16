@@ -1,4 +1,4 @@
-secret.txt
+secretsecret.txt
 *.log
 node_modules/
-
+secret.txt
